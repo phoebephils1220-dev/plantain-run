@@ -1,0 +1,11 @@
+{
+  "contracts": [
+    {
+      "name": "PlantainRun3787",
+      "args": {
+        "gd_": "${GOODDOLLAR}",
+        "publisher_": "${DEPLOYER}"
+      }
+    }
+  ]
+}
